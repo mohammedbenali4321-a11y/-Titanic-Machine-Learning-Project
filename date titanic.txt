@@ -7,6 +7,8 @@
 
 Directed by 		   : Mohamed BEN ALI 
 
+Prof				   : Salhi
+
 NOM DU PROJET          : Mock Competition 
 
 DOMAINE                : Data Science / Data Analyst / Machine Learning 
